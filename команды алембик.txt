@@ -1,0 +1,12 @@
+alembic revision --autogenerate -m "initial migration" 
+для миграции
+
+alembic init migrations
+в самом начале прописать чтобы использовать алембик, переместить папку migrations в папку с приложением, ini файл вынести
+
+alembic upgrade head
+можно прописать, я прописал её после alembic revision --autogenerate -m "initial migration" 
+так же в папке migrations/version/ у файла будет revision_id можно вместо head поставить его
+
+alembic downgrade -1 
+-1 это 1 миграция назад
